@@ -3,6 +3,7 @@
 A small GTK app that switches your whole XFCE desktop between complete looks in one click:
 panel layout, window borders, widgets, icons, cursor, fonts, wallpaper and the Plank dock. Every
 theme has a light and a dark side, chosen with a **Dark** switch on its card.
+Largely built using claude in a few hours, running on my 2009 Macbook 13in.
 
 It comes with 23 themes:
 
