@@ -1,0 +1,7 @@
+{
+  "name": "Mac OS X Snow Leopard",
+  "kind": "snapshot",
+  "description": "Leopard Aqua windows, purple aurora",
+  "builtin": false,
+  "plank": true
+}

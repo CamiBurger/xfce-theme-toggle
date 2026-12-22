@@ -1,0 +1,29 @@
+/* homemade dark version of a theme that has none */
+@define-color theme_bg_color #2b2b2e; @define-color bg_color #2b2b2e;
+@define-color theme_fg_color #e4e4e4; @define-color fg_color #e4e4e4;
+@define-color theme_base_color #1d1d20; @define-color base_color #1d1d20;
+@define-color theme_text_color #e8e8e8; @define-color text_color #e8e8e8;
+@define-color insensitive_fg_color #8a8a8a; @define-color borders #111114;
+window, .background, dialog, messagedialog, headerbar, .titlebar, toolbar, .toolbar,
+menubar, statusbar, scrolledwindow, notebook, notebook > header, actionbar {
+  background-color: #2b2b2e; background-image: none; color: #e4e4e4; border-color: #111114; }
+.view, iconview, treeview, textview text, list, row, .sidebar, placessidebar, entry, spinbutton,
+combobox box, .content-view {
+  background-color: #1d1d20; background-image: none; color: #e8e8e8; }
+.view:selected, row:selected, treeview:selected, iconview:selected {
+  background-color: #6666cc; color: #ffffff; }
+menu, .menu, .context-menu, popover, popover.background, tooltip, tooltip.background {
+  background-color: #2b2b2e; background-image: none; color: #e4e4e4; }
+menuitem:hover, menu menuitem:hover { background-color: #6666cc; color: #ffffff; }
+button { color: #e4e4e4; }
+label { color: inherit; }
+.xfce4-panel.background { background-color: #333336; background-image: none; border-bottom: 1px solid #000000; }
+.xfce4-panel.background label { color: #eeeeee; text-shadow: none; }
+/* PANEL-BUTTONS-FLAT */
+.xfce4-panel.background button, .xfce4-panel.background button:checked,
+.xfce4-panel.background button:active, .xfce4-panel.background .tasklist button {
+  background-color: transparent; background-image: none; border-color: transparent; box-shadow: none; }
+.xfce4-panel.background button:hover { background-color: rgba(255,255,255,0.12); background-image: none; }
+headerbar button, .titlebar button, toolbar button {
+  background-image: none; background-color: #3a3a3e; border-color: #1a1a1c; color: #e4e4e4; box-shadow: none; }
+headerbar button:hover, .titlebar button:hover, toolbar button:hover { background-color: #48484d; }

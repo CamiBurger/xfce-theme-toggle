@@ -1,0 +1,7 @@
+{
+  "name": "Mac OS X Leopard",
+  "kind": "snapshot",
+  "plank": true,
+  "description": "Leopard Aqua windows, Lucida Grande, top bar + dock",
+  "builtin": false
+}

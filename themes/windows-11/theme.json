@@ -1,0 +1,7 @@
+{
+  "name": "Windows 11",
+  "kind": "snapshot",
+  "description": "Fluent: rounded windows, centered taskbar",
+  "builtin": false,
+  "plank": false
+}

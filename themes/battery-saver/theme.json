@@ -1,0 +1,7 @@
+{
+  "name": "Battery saver",
+  "kind": "snapshot",
+  "description": "No animations, transparency or dock: fastest on this MacBook",
+  "builtin": false,
+  "plank": false
+}

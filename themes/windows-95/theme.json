@@ -1,0 +1,7 @@
+{
+  "name": "Windows 95",
+  "kind": "snapshot",
+  "plank": false,
+  "description": "Chicago95: grey taskbar, Start button, teal desktop",
+  "builtin": false
+}

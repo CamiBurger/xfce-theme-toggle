@@ -1,0 +1,45 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-desktop" version="1.0">
+  <property name="desktop-icons" type="empty">
+    <property name="icon-size" type="empty"/>
+    <property name="file-icons" type="empty">
+      <property name="show-filesystem" type="empty"/>
+      <property name="show-home" type="empty"/>
+      <property name="show-trash" type="empty"/>
+      <property name="show-removable" type="empty"/>
+    </property>
+    <property name="show-thumbnails" type="empty"/>
+    <property name="use-custom-font-size" type="empty"/>
+    <property name="font-size" type="empty"/>
+    <property name="style" type="empty"/>
+    <property name="tooltip-size" type="empty"/>
+    <property name="show-tooltips" type="empty"/>
+  </property>
+  <property name="desktop-menu" type="empty">
+    <property name="show" type="empty"/>
+  </property>
+  <property name="last-settings-migration-version" type="uint" value="1"/>
+  <property name="backdrop" type="empty">
+    <property name="screen0" type="empty">
+      <property name="monitorLVDS-1" type="empty">
+        <property name="workspace0" type="empty">
+          <property name="last-image" type="string" value="@HOME@/.local/share/backgrounds/theme-toggle/real-win7-harmony.jpg"/>
+          <property name="image-style" type="int" value="5"/>
+        </property>
+        <property name="workspace1" type="empty">
+          <property name="last-image" type="string" value="@HOME@/.local/share/backgrounds/theme-toggle/real-win7-harmony.jpg"/>
+          <property name="image-style" type="int" value="5"/>
+        </property>
+        <property name="workspace2" type="empty">
+          <property name="last-image" type="string" value="@HOME@/.local/share/backgrounds/theme-toggle/real-win7-harmony.jpg"/>
+          <property name="image-style" type="int" value="5"/>
+        </property>
+        <property name="workspace3" type="empty">
+          <property name="last-image" type="string" value="@HOME@/.local/share/backgrounds/theme-toggle/real-win7-harmony.jpg"/>
+          <property name="image-style" type="int" value="5"/>
+        </property>
+      </property>
+    </property>
+  </property>
+</channel>

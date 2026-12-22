@@ -1,0 +1,7 @@
+* { font-family: Monospace; }
+window, .background, headerbar, .titlebar, toolbar, menu, popover { background-color: #000000; background-image: none; color: #33ff66; }
+.view, treeview, iconview, list, row, entry, .sidebar, placessidebar, textview text { background-color: #020a02; color: #33ff66; }
+.view:selected, row:selected, menuitem:hover { background-color: #00aa33; color: #000000; }
+label { color: inherit; }
+.xfce4-panel.background { background-color: #000000; background-image: none; border-top: 1px solid #00aa33; }
+.xfce4-panel.background label { color: #33ff66; }

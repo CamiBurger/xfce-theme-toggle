@@ -1,0 +1,19 @@
+/* homemade dark version of a theme that has none */
+@define-color theme_bg_color #2b2b2e; @define-color bg_color #2b2b2e;
+@define-color theme_fg_color #e4e4e4; @define-color fg_color #e4e4e4;
+@define-color theme_base_color #1d1d20; @define-color base_color #1d1d20;
+@define-color theme_text_color #e8e8e8; @define-color text_color #e8e8e8;
+@define-color insensitive_fg_color #8a8a8a; @define-color borders #111114;
+window, .background, dialog, messagedialog, headerbar, .titlebar, toolbar, .toolbar,
+menubar, statusbar, scrolledwindow, notebook, notebook > header, actionbar {
+  background-color: #2b2b2e; background-image: none; color: #e4e4e4; border-color: #111114; }
+.view, iconview, treeview, textview text, list, row, .sidebar, placessidebar, entry, spinbutton,
+combobox box, .content-view {
+  background-color: #1d1d20; background-image: none; color: #e8e8e8; }
+.view:selected, row:selected, treeview:selected, iconview:selected {
+  background-color: #000080; color: #ffffff; }
+menu, .menu, .context-menu, popover, popover.background, tooltip, tooltip.background {
+  background-color: #2b2b2e; background-image: none; color: #e4e4e4; }
+menuitem:hover, menu menuitem:hover { background-color: #000080; color: #ffffff; }
+button { color: #e4e4e4; }
+label { color: inherit; }

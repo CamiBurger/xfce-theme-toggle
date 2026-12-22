@@ -1,0 +1,7 @@
+{
+  "name": "Mac OS 9",
+  "kind": "snapshot",
+  "description": "Platinum grey windows, striped title bars, no dock",
+  "builtin": false,
+  "plank": false
+}

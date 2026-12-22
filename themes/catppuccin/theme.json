@@ -1,0 +1,7 @@
+{
+  "name": "Catppuccin",
+  "kind": "snapshot",
+  "description": "Soft pastel colours: Latte (light) and Mocha (dark)",
+  "builtin": false,
+  "plank": true
+}

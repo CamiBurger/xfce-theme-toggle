@@ -1,0 +1,33 @@
+/* homemade dark version of a theme that has none */
+@define-color theme_bg_color #2b2b2e; @define-color bg_color #2b2b2e;
+@define-color theme_fg_color #e4e4e4; @define-color fg_color #e4e4e4;
+@define-color theme_base_color #1d1d20; @define-color base_color #1d1d20;
+@define-color theme_text_color #e8e8e8; @define-color text_color #e8e8e8;
+@define-color insensitive_fg_color #8a8a8a; @define-color borders #111114;
+window, .background, dialog, messagedialog, headerbar, .titlebar, toolbar, .toolbar,
+menubar, statusbar, scrolledwindow, notebook, notebook > header, actionbar {
+  background-color: #2b2b2e; background-image: none; color: #e4e4e4; border-color: #111114; }
+.view, iconview, treeview, textview text, list, row, .sidebar, placessidebar, entry, spinbutton,
+combobox box, .content-view {
+  background-color: #1d1d20; background-image: none; color: #e8e8e8; }
+.view:selected, row:selected, treeview:selected, iconview:selected {
+  background-color: #316ac5; color: #ffffff; }
+menu, .menu, .context-menu, popover, popover.background, tooltip, tooltip.background {
+  background-color: #2b2b2e; background-image: none; color: #e4e4e4; }
+menuitem:hover, menu menuitem:hover { background-color: #316ac5; color: #ffffff; }
+button { color: #e4e4e4; }
+label { color: inherit; }
+/* Windows XP Luna taskbar + Start button */
+.xfce4-panel.background {
+  background-color: #1b1b1b;
+  background-image: linear-gradient(to bottom, #3a3a3a 0%, #4a4a4a 8%, #202020 40%, #262626 88%, #0c0c0c 100%);
+}
+.xfce4-panel.background label { color: #ffffff; }
+#whiskermenu-button {
+  background-image: linear-gradient(to bottom, #3c9a3c 0%, #5cc95c 15%, #379b37 55%, #2d852d 85%, #1e6d1e 100%);
+  border: none; border-radius: 0 12px 12px 0; padding: 0 16px 0 8px; margin: 0;
+}
+#whiskermenu-button label {
+  color: #ffffff; font-weight: bold; font-style: italic; font-size: 12pt;
+  text-shadow: 1px 1px 1px #1a4d1a;
+}

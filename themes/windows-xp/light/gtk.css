@@ -1,0 +1,14 @@
+/* Windows XP Luna taskbar + Start button */
+.xfce4-panel.background {
+  background-color: #245edb;
+  background-image: linear-gradient(to bottom, #3168d5 0%, #4993e6 8%, #2157d7 40%, #2663e0 88%, #1941a5 100%);
+}
+.xfce4-panel.background label { color: #ffffff; }
+#whiskermenu-button {
+  background-image: linear-gradient(to bottom, #3c9a3c 0%, #5cc95c 15%, #379b37 55%, #2d852d 85%, #1e6d1e 100%);
+  border: none; border-radius: 0 12px 12px 0; padding: 0 16px 0 8px; margin: 0;
+}
+#whiskermenu-button label {
+  color: #ffffff; font-weight: bold; font-style: italic; font-size: 12pt;
+  text-shadow: 1px 1px 1px #1a4d1a;
+}

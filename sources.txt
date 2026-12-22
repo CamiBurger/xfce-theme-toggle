@@ -1,0 +1,26 @@
+# Upstream theme and icon projects, pinned to the commits the themes were made with.
+# install.sh downloads each one into its cache folder and copies the theme out of it.
+# name                     url                                                      commit
+WhiteSur-gtk-theme         https://github.com/vinceliuice/WhiteSur-gtk-theme.git      d5782652d412137e26fb8ff55b55a5572e4c6995
+WhiteSur-icon-theme        https://github.com/vinceliuice/WhiteSur-icon-theme.git     73d8040da51a9ed74e47c7366e7e9ff437601a5c
+WhiteSur-cursors           https://github.com/vinceliuice/WhiteSur-cursors.git        e190baf618ed95ee217d2fd45589bd309b37672b
+Fluent-gtk-theme           https://github.com/vinceliuice/Fluent-gtk-theme.git        7a49a464b0188c340101c52965c18190b1c694cf
+Fluent-icon-theme          https://github.com/vinceliuice/Fluent-icon-theme.git       c8a244f571ef8fb47812bdc9dbce76546cedce69
+Chicago95                  https://github.com/grassmunk/Chicago95.git                 5da19b8b1e2a886ebf6628403023d5fac3acc3ee
+Windows-XP                 https://github.com/B00merang-Project/Windows-XP.git        7637830906823af40a3cd7e7079be753d8b7d679
+Windows-XP-icons           https://github.com/B00merang-Artwork/Windows-XP.git        24e95ad2b12c55dd11883ee7066525527d944039
+Windows-Classic            https://github.com/B00merang-Project/Windows-Classic.git   0e229ed7f3388e5d5319615c4f9aa7a1749ff2f0
+Windows-7                  https://github.com/B00merang-Project/Windows-7.git         943b5307b349d3526068be0fa32f7549ee37ab45
+Windows-7-icons            https://github.com/B00merang-Artwork/Windows-7.git         b1577ced806262ae0caad89ed183d1d5b0336852
+Windows-10                 https://github.com/B00merang-Project/Windows-10.git        3a4116603b66a9adcb78f3987d7ea6f01de1cbce
+Windows-10-icons           https://github.com/B00merang-Artwork/Windows-10.git        9f199c6b7c6050f36d0d15aaa6e9f4847e8b9066
+Windows-10-Dark            https://github.com/B00merang-Project/Windows-10-Dark.git   10e4bd54b8ca14f5efb741c891d19090493ff476
+Windows-10-Dark-icons      https://github.com/B00merang-Artwork/Windows-10-Dark.git   d020891a066e5bcb27cf38b898738cd67bd80064
+Mac-OS-9                   https://github.com/B00merang-Project/Mac-OS-9.git          ca8a5d2a3fb1976cf904133574a3d0022ac2cf71
+Mac-OS-X-Cheetah           https://github.com/B00merang-Project/Mac-OS-X-Cheetah.git  f0bf2e2e66e45cab6890fb05bd0cbb0633baf22a
+Mac-OS-X-Cheetah-icons     https://github.com/B00merang-Artwork/Mac-OS-X-Cheetah.git  2d4ae3f64f80701e3bef23f6211c9a3bd8ad41c8
+OS-X-Leopard               https://github.com/B00merang-Project/OS-X-Leopard.git      cf4db83440d45e02bb849e54003664b931386acd
+BeOS                       https://github.com/B00merang-Project/BeOS.git              a3e1ad0d7a913f16377386a3ba942b4f8d4e2420
+Nordic                     https://github.com/EliverLara/Nordic.git                   be5bda37ba01139650e34238336e58e065d2f406
+Nordic-Polar               https://github.com/EliverLara/Nordic-Polar.git             4103a3d4e3445e71de6544b348a3562fa2021ead
+dracula-gtk                https://github.com/dracula/gtk.git                         71640b9456110f3bac2130d0b387a3154a9fb4d2

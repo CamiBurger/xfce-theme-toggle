@@ -1,0 +1,8 @@
+window, .background { background-color: #fff3fb; color: #3d1f5c; }
+.view, treeview, iconview, list, row, entry, .sidebar, placessidebar { background-color: #ffffff; color: #3d1f5c; }
+.view:selected, row:selected, menuitem:hover { background-color: #c58cff; color: #ffffff; }
+.xfce4-panel.background { background-color: rgba(255,214,240,0.9); background-image: none; border: none; }
+.xfce4-panel.background label { color: #5c1f7a; text-shadow: none; }
+/* DESKTOP-LABELS-DARK */
+XfdesktopIconView.view, XfdesktopIconView.view.label, .xfdesktop-icon-view.view { color: #1a1a1a; text-shadow: none; }
+XfdesktopIconView.view:active, .xfdesktop-icon-view.view:active { color: #ffffff; }

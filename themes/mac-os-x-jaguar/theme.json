@@ -1,0 +1,7 @@
+{
+  "name": "Mac OS X Jaguar",
+  "kind": "snapshot",
+  "description": "Early Aqua: pinstripes, jelly buttons, blue swoosh",
+  "builtin": false,
+  "plank": true
+}

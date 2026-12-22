@@ -1,0 +1,5 @@
+.xfce4-panel.background { background-color: rgba(243,243,243,0.92); background-image: none; border: none; }
+.xfce4-panel.background label { color: #000000; text-shadow: none; }
+/* DESKTOP-LABELS-DARK */
+XfdesktopIconView.view, XfdesktopIconView.view.label, .xfdesktop-icon-view.view { color: #1a1a1a; text-shadow: none; }
+XfdesktopIconView.view:active, .xfdesktop-icon-view.view:active { color: #ffffff; }

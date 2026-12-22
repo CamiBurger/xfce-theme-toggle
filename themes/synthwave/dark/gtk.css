@@ -1,0 +1,6 @@
+window, .background { background-color: #1a0b2e; color: #f6e8ff; }
+.view, treeview, iconview, list, row, entry, .sidebar, placessidebar { background-color: #241140; color: #f6e8ff; }
+.view:selected, row:selected, menuitem:hover { background-color: #ff2ad4; color: #ffffff; }
+headerbar, .titlebar, toolbar { background-color: #2b0f4c; background-image: none; color: #ffb3ec; }
+.xfce4-panel.background { background-color: rgba(26,4,51,0.92); background-image: none; border-bottom: 1px solid #ff2ad4; }
+.xfce4-panel.background label { color: #ff6ad5; text-shadow: none; }

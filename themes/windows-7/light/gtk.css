@@ -1,0 +1,5 @@
+.xfce4-panel.background { background-color: rgba(18,42,74,0.88);
+  background-image: linear-gradient(to bottom, rgba(110,150,200,0.55), rgba(20,45,80,0.85) 45%, rgba(10,25,50,0.92));
+  border-top: 1px solid rgba(160,200,255,0.5); }
+.xfce4-panel.background label { color: #ffffff; text-shadow: 0 0 4px #000000; }
+#whiskermenu-button { border-radius: 50%; padding: 0 6px; }

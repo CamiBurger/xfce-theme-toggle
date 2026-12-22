@@ -1,0 +1,8 @@
+[docks/dock1]
+alignment='center'
+dock-items=['thunar.dockitem', 'chromium-browser.dockitem', 'xfce4-terminal.dockitem', 'mintinstall.dockitem', 'xfce-settings-manager.dockitem']
+hide-mode='none'
+icon-size=40
+position='right'
+theme='Lion'
+zoom-enabled=false

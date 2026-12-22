@@ -1,0 +1,7 @@
+* { font-family: Monospace; }
+.view:selected, row:selected, menuitem:hover { background-color: #00aa33; color: #ffffff; }
+.xfce4-panel.background { background-color: #e8ffe8; background-image: none; border-top: 1px solid #00aa33; }
+.xfce4-panel.background label { color: #006622; }
+/* DESKTOP-LABELS-DARK */
+XfdesktopIconView.view, XfdesktopIconView.view.label, .xfdesktop-icon-view.view { color: #1a1a1a; text-shadow: none; }
+XfdesktopIconView.view:active, .xfdesktop-icon-view.view:active { color: #ffffff; }

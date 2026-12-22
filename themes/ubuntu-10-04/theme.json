@@ -1,0 +1,7 @@
+{
+  "name": "Ubuntu 10.04",
+  "kind": "snapshot",
+  "description": "Radiance (light) and Ambiance (dark), aubergine and orange",
+  "builtin": false,
+  "plank": false
+}

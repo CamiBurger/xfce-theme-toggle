@@ -1,0 +1,7 @@
+{
+  "name": "Windows 7",
+  "kind": "snapshot",
+  "description": "Aero glass taskbar, round Start orb, blue light beams",
+  "builtin": false,
+  "plank": false
+}

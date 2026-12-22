@@ -1,0 +1,9 @@
+.xfce4-panel.background { background-color: #f5e9c9; background-image: none; border: none; }
+.xfce4-panel.background label { color: #1f1f1f; text-shadow: none; }
+@define-color theme_selected_bg_color #a3144d; @define-color selected_bg_color #a3144d;
+.view:selected, row:selected, menuitem:hover { background-color: #a3144d; color: #fffbeb; }
+window, .background { background-color: #fffbeb; color: #1f1f1f; }
+.view, treeview, iconview, list, row, entry, .sidebar, placessidebar { background-color: #fffdf5; color: #1f1f1f; }
+/* DESKTOP-LABELS-DARK */
+XfdesktopIconView.view, XfdesktopIconView.view.label, .xfdesktop-icon-view.view { color: #1a1a1a; text-shadow: none; }
+XfdesktopIconView.view:active, .xfdesktop-icon-view.view:active { color: #ffffff; }

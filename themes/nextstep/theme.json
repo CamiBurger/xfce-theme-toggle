@@ -1,0 +1,7 @@
+{
+  "name": "NeXTSTEP",
+  "kind": "snapshot",
+  "description": "Grey and black, dock down the right side",
+  "builtin": false,
+  "plank": true
+}

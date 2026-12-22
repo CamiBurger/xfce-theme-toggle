@@ -1,0 +1,7 @@
+{
+  "name": "BeOS",
+  "kind": "snapshot",
+  "description": "BeOS grey widgets, top bar, blue desktop",
+  "builtin": false,
+  "plank": false
+}

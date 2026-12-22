@@ -1,0 +1,7 @@
+{
+  "name": "macOS Lion clone",
+  "kind": "snapshot",
+  "plank": true,
+  "description": "Lion wallpaper, Lucida Grande, top bar + dock",
+  "builtin": true
+}

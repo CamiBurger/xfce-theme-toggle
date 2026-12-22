@@ -1,0 +1,17 @@
+only_maximized=false
+show_on_desktop=false
+show_app_icon=false
+hide_title=false
+size_mode=0
+title_alignment=0
+title_padding=8
+sync_wm_font=true
+title_font=Lucida Grande Bold 10
+full_name=true
+two_lines=false
+show_tooltips=true
+title_size=60
+subtitle_font=sans 10
+inactive_text_alpha=60
+inactive_text_shade=110
+

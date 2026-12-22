@@ -1,0 +1,8 @@
+/* LION-MENUBAR-BEGIN (dark) */
+.xfce4-panel.background {
+  background-color: #2e2e2e;
+  background-image: linear-gradient(to bottom, #4a4a4a, #262626);
+  border-bottom: 1px solid #101010;
+}
+.xfce4-panel.background label { color: #f0f0f0; text-shadow: 0 -1px rgba(0,0,0,0.6); }
+/* LION-MENUBAR-END */

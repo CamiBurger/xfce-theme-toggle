@@ -1,0 +1,12 @@
+{
+  "name": "Linux Mint",
+  "kind": "stock-mint",
+  "plank": false,
+  "description": "Stock Linux Mint Xfce look",
+  "builtin": true,
+  "wallpaper": "",
+  "dark_options": {
+    "gtk_theme": "Mint-Y-Dark-Aqua",
+    "wm_theme": "Mint-Y-Dark-Aqua"
+  }
+}

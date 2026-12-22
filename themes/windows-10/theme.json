@@ -1,0 +1,7 @@
+{
+  "name": "Windows 10",
+  "kind": "snapshot",
+  "description": "Flat Windows 10: square tiles, blue light window",
+  "builtin": false,
+  "plank": false
+}

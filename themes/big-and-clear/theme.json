@@ -1,0 +1,7 @@
+{
+  "name": "Big & clear",
+  "kind": "snapshot",
+  "description": "Large text, icons and cursor with strong contrast",
+  "builtin": false,
+  "plank": false
+}

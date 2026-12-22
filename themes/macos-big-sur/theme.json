@@ -1,0 +1,7 @@
+{
+  "name": "macOS Big Sur",
+  "kind": "snapshot",
+  "description": "Modern macOS: rounded windows, translucent menu bar",
+  "builtin": false,
+  "plank": true
+}

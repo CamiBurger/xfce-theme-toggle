@@ -1,0 +1,7 @@
+{
+  "name": "Windows 2000",
+  "kind": "snapshot",
+  "description": "Classic grey windows, gradient title bars, blue desktop",
+  "builtin": false,
+  "plank": false
+}

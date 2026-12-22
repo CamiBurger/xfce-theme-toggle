@@ -1,0 +1,7 @@
+window, .background, headerbar, .titlebar, toolbar, menu, popover { background-color: #000000; background-image: none; color: #ffffff; }
+.view, treeview, iconview, list, row, entry, .sidebar, placessidebar, textview text { background-color: #000000; color: #ffffff; }
+.view:selected, row:selected, menuitem:hover { background-color: #ffff00; color: #000000; }
+button { border: 2px solid #ffffff; color: #ffffff; }
+label { color: inherit; }
+.xfce4-panel.background { background-color: #000000; background-image: none; border-top: 2px solid #ffffff; }
+.xfce4-panel.background label { color: #ffffff; }
